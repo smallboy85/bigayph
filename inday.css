@@ -1,0 +1,46 @@
+/* Inday-specific status styling */
+.inday-manager {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    padding: 12px;
+    background: linear-gradient(135deg, #f7d070, #f0b429);
+    border-radius: 12px;
+    border: 1px solid #c8901a;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.inday-manager:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3), 0 0 16px rgba(240, 180, 41, 0.6);
+}
+.inday-manager img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #f0b429, 0 0 12px rgba(240, 180, 41, 0.6);
+    background: #fff;
+}
+.inday-manager p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+.inday-manager p b {
+    color: #8a5a00;
+}
+.inday-manager .shield {
+    color: #8a5a00;
+    font-size: 1.4em;
+    line-height: 1;
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8));
+    animation: shield-pulse 2s ease-in-out infinite;
+}
+@keyframes shield-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.12); opacity: 0.85; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .inday-manager .shield { animation: none; }
+}

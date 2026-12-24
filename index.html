@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BigayPH — Bigay na, hindi basura 🌱 | Go Green para sa Mother Earth</title>
+<meta name="description" content="The PH Go Green movement: give away your unused things for free or cheap. Less garbage, happier neighbors, healthier Mother Earth. Para sa Pilipinas. 🌏">
+<meta property="og:title" content="BigayPH — Bigay na, hindi basura 🌱">
+<meta property="og:description" content="Sali na sa Go Green movement! Give away what you don't use — may kapitbahay na kailangan 'yan. Less garbage para sa Mother Earth. 🇵🇭">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bigay.rmqueonlinebusiness.com/">
+<meta property="og:locale" content="en_PH">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BigayPH — Bigay na, hindi basura 🌱">
+<meta name="twitter:description" content="Sali na sa Go Green movement! Give away what you don't use — may kapitbahay na kailangan 'yan. Less garbage para sa Mother Earth. 🇵🇭">
+<meta name="theme-color" content="#2e7d32">
+<link rel="canonical" href="https://bigay.rmqueonlinebusiness.com/">
+<meta name="google-site-verification" content="google85eb2e97bbb77119">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="BigayPH, give away Philippines, free stuff PH, ukay, bigayan, go green Philippines, recycling, bawas basura, second hand items, community sharing, Mother Earth, sustainable living PH">
+<meta name="author" content="RM Que Online Business">
+<link rel="icon" href="inday-avatar.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "BigayPH",
+  "alternateName": "Bigay na, hindi basura",
+  "url": "https://bigay.rmqueonlinebusiness.com/",
+  "inLanguage": "fil-PH",
+  "description": "The PH Go Green movement: give away your unused things for free or cheap. Less garbage, happier neighbors, healthier Mother Earth.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "RM Que Online Business",
+    "url": "https://portfolio.rmqueonlinebusiness.com/"
+  }
+}
+</script>
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="inday.css?v=2">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>BigayPH <span class="leaf">🌱</span></h1>
+    <div class="inday-manager" role="note">
+      <span class="shield" aria-hidden="true">⚠</span><img src="inday-avatar.png" alt="Inday AI — official RM Que AI Autobots figure">
+      <p><b>Inday AI</b> manages this page — she keeps the community safe, monitors every handover, and is ready to help in Bisaya or English. 🌏</p>
+    </div>
+    <p class="tag">Bigay na, hindi basura. Give away what you don't use — may kapitbahay na kailangan 'yan. <b>Sali na sa Go Green movement para sa Mother Earth! 🌏</b></p>
+    <div class="impact" id="impact" aria-live="polite">
+      <div class="imp"><b id="imp-posted">–</b><span>items posted</span></div>
+      <div class="imp"><b id="imp-rehomed">–</b><span>rehomed ♻️</span></div>
+      <div class="imp"><b id="imp-kg">–</b><span>kg saved from landfill</span></div>
+      <div class="imp"><b id="imp-co2">–</b><span>kg CO₂ est. avoided</span></div>
+    </div>
+    <button class="btn" id="open-post">＋ Bigay mo na 'yan — post an item</button>  </div>
+</header>
+
+<main class="wrap">
+  <section class="filters">
+    <input type="search" id="q" placeholder="Search: table, baby, books…" aria-label="Search items">
+    <select id="category" aria-label="Category">
+      <option value="">All categories</option>
+    </select>
+  </section>
+
+  <section id="feed" class="feed" aria-label="Available items"></section>
+  <p id="empty" class="empty" hidden>Wala pa dito — be the first to give! 🎁</p>
+
+  <section class="safety">
+    <h2>🛡️ Safety first (basahan rules)</h2>
+    <ul>
+      <li>Meet in a <b>public place</b> — guardhouse, mall, barangay hall.</li>
+      <li><b>Check the item</b> before taking it. No online payments for FREE items.</li>
+      <li>Free = walang bayad. Discounted = pay on pickup only, never advance.</li>
+      <li>Report bad actors to the page admin. Keep it kind, kabayan. 💚</li>
+    </ul>
+  </section>
+</main>
+
+<dialog id="post-dialog">
+  <form id="post-form" method="dialog">
+    <h2>Post an item</h2>
+    <label>Title <input name="title" required maxlength="120" placeholder="e.g. Wooden study table"></label>
+    <label>Description <textarea name="description" maxlength="3000" placeholder="Ano'ng kondisyon? Bakit ibinibigay? Saan pick-up?"></textarea></label>
+    <div class="row2">
+      <label>Category <select name="category" id="post-category"></select></label>
+      <label>Condition <select name="condition" id="post-condition"></select></label>
+    </div>
+    <div class="row2">
+      <label>Type
+        <select name="price_mode" id="post-mode">
+          <option value="free">FREE — libre</option>
+          <option value="discount">Discounted — may halaga</option>
+        </select>
+      </label>
+      <label>Price ₱ <input name="price" id="post-price" type="number" min="1" step="any" disabled placeholder="only for discounted"></label>
+    </div>
+    <label>Location <input name="location" maxlength="120" placeholder="City / barangay"></label>
+    <div class="row2">
+      <label>Contact via
+        <select name="contact_type" id="post-ctype">
+          <option value="messenger">Messenger link</option>
+          <option value="phone">Mobile number</option>
+          <option value="email">Email</option>
+        </select>
+      </label>
+      <label>Contact value <input name="contact_value" required maxlength="160" placeholder="m.me/… or 0917…"></label>
+    </div>
+    <label>Photo <input name="photo" type="file" accept="image/jpeg,image/png"></label>
+    <p class="hint">After posting, save your <b>edit code</b> — that's how you mark it rehomed or delete it.</p>
+    <div class="actions">
+      <button type="button" class="ghost" id="post-cancel">Cancel</button>
+      <button type="submit" class="btn" id="post-submit">Post it 🎁</button>
+    </div>
+    <p id="post-result" class="hint" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<dialog id="claim-dialog">
+  <div id="claim-body"></div>
+  <div class="actions"><button class="ghost" id="claim-close">Close</button></div>
+</dialog>
+
+<footer class="wrap foot">
+  <p><b>BigayPH</b> — bigay na, hindi basura. Community giveaways para sa malinis na Pilipinas. 🇵🇭</p>
+  <p class="foot-links">
+    <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7530824906100436993" target="_blank" rel="noopener noreferrer" class="li-pill">✦ Subscribe on LinkedIn</a>
+  </p>
+</footer>
+<script src="app.js"></script>
+
+<!-- Inday AI chatbot — lower left -->
+<div id="inday-chat" aria-label="Chat with Inday AI">
+  <button id="inday-fab" aria-expanded="false" aria-controls="inday-panel" title="Chat with Inday AI">
+    <img src="inday-avatar.png" alt="">
+    <span class="inday-dot" aria-hidden="true"></span>
+  </button>
+  <div id="inday-panel" hidden>
+    <div class="inday-head" id="inday-head" title="Minimize chat">
+      <img src="inday-avatar.png" alt="">
+      <div><b>Inday AI</b><small>BigayPH helper · online</small></div>
+      <button id="inday-min" aria-label="Minimize chat"><span class="arw">▾</span></button>
+      <button id="inday-close" aria-label="Close chat">✕</button>
+    </div>
+    <div id="inday-log" aria-live="polite">
+      <div class="msg bot">Kumusta! 👋 Ako si Inday AI — taga-bantay ng BigayPH. Nagtatanong about sa page? Post ba, claim, o safety sa meetup? Andito ako. 😊</div>
+    </div>
+    <form id="inday-form">
+      <input id="inday-input" type="text" placeholder="Type your message…" maxlength="1000" autocomplete="off" aria-label="Message Inday AI">
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </div>
+</div>
+<style>
+#inday-chat{position:fixed;left:18px;bottom:18px;z-index:60;font-family:inherit}
+#inday-fab{position:relative;width:60px;height:60px;border-radius:50%;border:2px solid #f0b429;cursor:pointer;padding:0;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.25),0 0 14px rgba(240,180,41,.5);transition:transform .15s}
+#inday-fab:hover{transform:scale(1.06)}
+#inday-fab img{width:100%;height:100%;border-radius:50%;display:block}
+.inday-dot{position:absolute;right:2px;top:2px;width:13px;height:13px;border-radius:50%;background:#2e7d32;border:2px solid #fff}
+#inday-panel{position:absolute;left:0;bottom:72px;width:320px;max-width:calc(100vw - 36px);background:#fff;border:1px solid rgba(240,180,41,.6);border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.28);overflow:hidden;display:flex;flex-direction:column}
+.inday-head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:linear-gradient(135deg,#f0b429,#e09f1f);color:#3a2a00;cursor:pointer;user-select:none}
+.inday-head img{width:36px;height:36px;border-radius:50%;border:2px solid #fff}
+.inday-head b{display:block;font-size:.95em}
+.inday-head small{opacity:.85}
+.inday-head button{background:transparent;border:0;font-size:1.05em;cursor:pointer;color:inherit;padding:2px 4px}
+.inday-head button:hover{opacity:.7}
+#inday-min{margin-left:auto}
+#inday-panel.collapsed #inday-log,#inday-panel.collapsed #inday-form{display:none}
+#inday-min .arw{display:inline-block;transition:transform .15s}
+#inday-panel.collapsed #inday-min .arw{transform:rotate(180deg)}
+#inday-log{padding:12px;height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;background:#fdfaf3}
+.msg{max-width:85%;padding:8px 11px;border-radius:12px;font-size:.88em;line-height:1.4;white-space:pre-wrap}
+.msg.bot{align-self:flex-start;background:#f2e8c9;color:#4a3a10;border-bottom-left-radius:4px}
+.msg.user{align-self:flex-end;background:#2e7d32;color:#fff;border-bottom-right-radius:4px}
+#inday-form{display:flex;gap:6px;padding:10px;border-top:1px solid #eee;background:#fff}
+#inday-input{flex:1;border:1px solid #ddd;border-radius:20px;padding:8px 12px;font-size:.9em;outline:none}
+#inday-input:focus{border-color:#f0b429}
+#inday-form button{width:38px;height:38px;border-radius:50%;border:0;background:#2e7d32;color:#fff;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#inday-fab{transition:none}}
+</style>
+<script>
+(function(){
+  var fab=document.getElementById('inday-fab'),panel=document.getElementById('inday-panel'),
+      log=document.getElementById('inday-log'),form=document.getElementById('inday-form'),
+      input=document.getElementById('inday-input'),closeBtn=document.getElementById('inday-close');
+  function add(text,who){var d=document.createElement('div');d.className='msg '+who;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+  fab.addEventListener('click',function(){panel.hidden=!panel.hidden;panel.classList.remove('collapsed');fab.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)input.focus()});
+  closeBtn.addEventListener('click',function(){panel.hidden=true;fab.setAttribute('aria-expanded','false')});
+  function minimize(){panel.classList.toggle('collapsed');document.getElementById('inday-min').setAttribute('aria-expanded',String(panel.classList.contains('collapsed')))}
+  document.getElementById('inday-head').addEventListener('click',function(e){if(e.target.closest('button')&&!e.target.closest('#inday-min'))return;minimize()});
+  document.getElementById('inday-min').addEventListener('click',function(e){e.stopPropagation();minimize()});
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();
+    var text=input.value.trim();if(!text)return;
+    add(text,'user');input.value='';
+    var wait=add('…','bot');
+    try{
+      var r=await fetch('/api/chat',{method:'POST',body:new URLSearchParams({message:text,chat_id:'web'})});
+      var data=await r.json();
+      wait.textContent=data.reply||'Pasensya po, may problema ako saglit. Subukan ulit. 😊';
+    }catch(err){wait.textContent='😴 Si Inday ay offline ngayon (mirror page ito). Chat with me live at bigay.rmqueonlinebusiness.com — bigay na, hindi basura! 🌱'}
+  });
+})();
+</script>
+</body>
+</html>
